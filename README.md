@@ -145,13 +145,6 @@ The manuscript settings are defined near the beginning or in the main entry poin
 
 See [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md) for the detailed script map.
 
-## Outputs and large files
-
-Checkpoints, predictions, cached embeddings, metrics, maps, and figures are intentionally ignored by Git through `.gitignore`. This avoids committing restricted data derivatives and large generated files. Archive approved outputs separately when needed for reproducibility.
-
-## Citation
-
-Citation metadata are provided in [`CITATION.cff`](CITATION.cff). Update the file with the article DOI and final bibliographic details after publication.
 
 ## License
 
