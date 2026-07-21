@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated manuscript."
+title: "Explainable spatiotemporal graph learning for localized infectious disease forecasting"
+type: software
+authors:
+  - family-names: Hashemi
+    given-names: Atiye Sadat
+  - family-names: Bonander
+    given-names: Carl
+  - family-names: Björk
+    given-names: Jonas
+version: 1.0.0
+date-released: 2026-07-21
+license: MIT
